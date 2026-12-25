@@ -1,0 +1,10 @@
+[2026-12-26 03:52:00] [INFO] Запуск music-cli v1.0.0
+[2026-12-26 03:52:00] [INFO] Аргументы: {'input': 'data/tracks.json', 'output': 'data/output.json', 'mode': 'stats', 'genre': None, 'max_duration': None, 'min_bpm': None, 'max_bpm': None, 'verbose': False}
+[2026-12-26 03:52:00] [INFO] Загружен файл: data/tracks.json (5 треков)
+[2026-12-26 03:52:00] [INFO] Сохранён результат: data/output.json (5 треков)
+[2026-12-26 03:52:00] [INFO] Завершение работы
+[2026-12-26 03:52:09] [INFO] Запуск music-cli v1.0.0
+[2026-12-26 03:52:09] [INFO] Аргументы: {'input': 'data/tracks.json', 'output': 'data/output.json', 'mode': 'process', 'genre': 'Rock', 'max_duration': None, 'min_bpm': None, 'max_bpm': None, 'verbose': True}
+[2026-12-26 03:52:09] [INFO] Загружен файл: data/tracks.json (5 треков)
+[2026-12-26 03:52:09] [INFO] Сохранён результат: data/output.json (3 треков)
+[2026-12-26 03:52:09] [INFO] Завершение работы
